@@ -33,6 +33,8 @@ from src.utils.util import crop_face
 from src.utils.frame_interpolation import init_frame_interpolation_model, batch_images_interpolation_tool
 
 
+import utils.transport
+import utils.session
 config = OmegaConf.load('./configs/prompts/animation_audio.yaml')
 if config.weight_dtype == "fp16":
     weight_dtype = torch.float16
